@@ -1,0 +1,1 @@
+TRAINING PPL + VÉLO V3 — NETLIFY\n\nGros exercices en Back-Off 1 / Back-Off 2 / Top Set. Isolations en mode classique. Dernier top set, record, suggestions et 3 derniers top sets.\n\nDéploiement : va sur https://app.netlify.com/drop, glisse ce ZIP, ouvre l’URL sur iPhone dans Safari, puis Partager > Ajouter à l’écran d’accueil.
